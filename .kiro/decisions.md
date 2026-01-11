@@ -1,0 +1,3 @@
+- Used scoring-based logic to make decisions transparent
+- Displayed reasons behind each model’s score
+- Updated comparison to modern LLMs (ChatGPT-5 / 5.1, Claude, Gemini)
